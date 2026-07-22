@@ -1,0 +1,14 @@
+{
+  "mae": 8.33,
+  "rmse": 26.89,
+  "r2": 0.9911,
+  "n_train": 12227,
+  "n_test": 3057,
+  "top_features": {
+    "units_sold": 0.5649355665227734,
+    "unit_price": 0.42929402730391053,
+    "discount_pct": 0.0033370937296293528,
+    "marketing_spend": 0.0016802572824550807,
+    "customer_segment_Regular": 0.00012196888789788524
+  }
+}
